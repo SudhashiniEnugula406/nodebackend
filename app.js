@@ -88,14 +88,16 @@
 const express = require("express");
 const app = express();
 const cors =require("cors");
-const PORT = 3000;
+const PORT = 3001;
 
 app.use(express.json());
 app.use(cors());
 const userRoutes = require("./routes/userRoutes");
-app.use("/users", userRoutes); // Mount routes
+app.use("/users", userRoutes); 
+
 
 app.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
+
 });
 
